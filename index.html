@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Water Reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>💧 Hostel Water Reminder System</h1>
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="text" id="time" placeholder="Enter Time (e.g 10:00 AM)">
+
+    <button onclick="generateReminder()">Generate Reminder</button>
+    <button onclick="enableNotification()">Enable Notification</button>
+
+    <div id="output"></div>
+  </div>
+
+  <!-- ========================= -->
+  <!-- 🔥 FIREBASE LIBRARIES -->
+  <!-- ========================= -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-messaging-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+  <!-- ========================= -->
+  <!-- 🔥 FIREBASE INIT -->
+  <!-- ========================= -->
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyDk-hvIb1xZ76y9wLRwSwNuraF-Pz2HuM0",
+      authDomain: "hostel-water-reminder.firebaseapp.com",
+      projectId: "hostel-water-reminder",
+      storageBucket: "hostel-water-reminder.appspot.com",
+      messagingSenderId: "93964091095",
+      appId: "1:93964091095:web:367fe3790dcff00a323a92"
+    };
+
+    // Initialize Firebase FIRST
+    firebase.initializeApp(firebaseConfig);
+
+    // Messaging instance
+    const messaging = firebase.messaging();
+  </script>
+
+  <!-- ========================= -->
+  <!-- 🔥 YOUR JS FILE (LAST) -->
+  <!-- ========================= -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
